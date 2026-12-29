@@ -32,11 +32,11 @@ I am based between San Francisco and Brisbane, Australia.
 
 ### Experience
 
-* GM AI & Engineering @ [Magentus](https://www.magentus.com/) <span style="float:right;">2026 - <i>present</i> </span>
-* Head of AI @ [Magentus](https://www.magentus.com/) <span style="float:right;">2025 - 2026</span>
-* CTO & co-founder @ [Dynomics Inc.](https://dynomics.com) <span style="float:right;">2021 - <i>present</i> </span>
-* CTO & co-founder @ Scaled Biolabs Inc. <span style="float:right;">2017 - 2020</span>
-* Postdoctoral Scholar, Massachusetts Institute of Technology<span style="float:right;">2013 - 2017</span>
+* <span style="float:right; margin-left:1em;">2026 - <i>present</i></span>GM AI & Engineering @ [Magentus](https://www.magentus.com/)
+* <span style="float:right; margin-left:1em;">2025 - 2026</span>Head of AI @ [Magentus](https://www.magentus.com/)
+* <span style="float:right; margin-left:1em;">2021 - <i>present</i></span>CTO & co-founder @ [Dynomics Inc.](https://dynomics.com)
+* <span style="float:right; margin-left:1em;">2017 - 2020</span>CTO & co-founder @ Scaled Biolabs Inc.
+* <span style="float:right; margin-left:1em;">2013 - 2017</span>Postdoctoral Scholar, Massachusetts Institute of Technology
 
 San Francisco accelerators:
 
@@ -45,8 +45,8 @@ San Francisco accelerators:
 
 ### Education
 
-* Ph.D. (computational astrophysics), University of Queensland<span style="float:right;">2008 - 2012</span>
-* Bachelor of Science (+Hons.), University of Queensland<span style="float:right;">2003 - 2007</span>
+* <span style="float:right; margin-left:1em;">2008 - 2012</span>Ph.D. (computational astrophysics), University of Queensland
+* <span style="float:right; margin-left:1em;">2003 - 2007</span>Bachelor of Science (+Hons.), University of Queensland
 
 ### Publications
 
@@ -85,7 +85,7 @@ Unable to load publication list.
 
 <ul id="publist-astro"></ul>
 
-<script src="https://unpkg.com/mustache@latest"></script>
+<script src="/js/mustache-4.2.0.min.js"></script>
 <script>
   var codeMap = {
   };

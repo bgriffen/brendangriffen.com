@@ -1,6 +1,6 @@
 # If your site is in 'https', then make sure your base url isn't written using 'http' otherwise your sitemap would
 # contain http (as opposeed to https) URLs. This would affect Google indexing of your URLs.
-baseURL: "https://brendangriffen.com/"
+baseURL: "https://www.brendangriffen.com/"
 title: bfg
 theme: [PaperMod]
 
@@ -82,7 +82,7 @@ params:
   ShowToc: true
   # comments: false
   #images: ["images/papermod-cover.png"]
-  math: true
+  # KaTeX is loaded only on pages with "math: true" in their front matter
   projectcards:
     - title: "imcyt"
       image: "assets/imcyt.jpg"

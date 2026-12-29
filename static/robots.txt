@@ -43,4 +43,4 @@ User-agent: Diffbot
 Disallow: /
 
 # Sitemap
-Sitemap: https://brendangriffen.com/sitemap.xml
+Sitemap: https://www.brendangriffen.com/sitemap.xml

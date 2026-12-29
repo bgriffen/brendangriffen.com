@@ -14,7 +14,6 @@ Previously, he studied cosmology and galaxy formation at the Kavli Institute at 
 
 - /about - Professional biography, experience, education, and publications
 - /code - Portfolio of software projects spanning biotech, geospatial, astrophysics, and hardware
-- /posts - Blog posts on technology and science
 
 ## Topics Covered
 
