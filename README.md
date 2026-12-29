@@ -11,7 +11,6 @@ Personal site.
 [![Hugo](https://img.shields.io/badge/Hugo-0.154.5-FF4088?style=flat-square&logo=hugo&logoColor=white)](https://gohugo.io)
 [![Deployed on Vercel](https://img.shields.io/badge/deployed%20on-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com)
 [![Analytics: PostHog](https://img.shields.io/badge/analytics-PostHog-1D4AFF?style=flat-square&logo=posthog&logoColor=white)](https://posthog.com)
-[![Errors: Sentry](https://img.shields.io/badge/errors-Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)](https://sentry.io)
 
 </div>
 
@@ -25,7 +24,8 @@ Personal site.
 | Theme | [PaperMod](https://github.com/adityatelange/hugo-PaperMod) | Vendored as a git submodule under `themes/PaperMod` |
 | Hosting | [Vercel](https://vercel.com/) | CDN, SSL, preview deploys per PR |
 | Analytics | [PostHog](https://posthog.com/) | Pageviews, autocapture, web vitals, sessions — production only |
-| Error tracking | [Sentry](https://sentry.io/) | Client-side JS errors via CDN loader — production only |
+| Error tracking | [PostHog](https://posthog.com/) | Client-side JS errors via `static/js/posthog-events.js` — production only |
+| Uptime | [Sentry](https://sentry.io/) | Checks the home page every minute; no code on the site |
 | Math | [KaTeX](https://katex.org/) | Loaded only on pages with `math: true` |
 
 ---
@@ -44,7 +44,7 @@ Forgot `--recurse-submodules`? Recover with:
 git submodule update --init --recursive
 ```
 
-> `hugo server` runs as `hugo.Environment == "development"`. The PostHog and Sentry script tags are gated to production, so local browsing won't pollute analytics or trigger Sentry alerts.
+> `hugo server` runs as `hugo.Environment == "development"`. The PostHog script tags are gated to production, so local browsing won't pollute analytics.
 
 ---
 
@@ -133,7 +133,7 @@ git commit -m "Bump PaperMod"
 
 ## Privacy & analytics
 
-PostHog and Sentry both load **only in production builds**. Anything you do running `hugo server` locally stays local. Both services use public DSNs/project tokens that are designed to ship in browser HTML — no secrets in this repo.
+PostHog loads **only in production builds**. Anything you do running `hugo server` locally stays local. It uses a public project token that is designed to ship in browser HTML — no secrets in this repo.
 
 ---
 
