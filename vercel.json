@@ -4,5 +4,10 @@
   "outputDirectory": "public",
   "framework": "hugo",
   "trailingSlash": true,
-  "cleanUrls": true
+  "cleanUrls": true,
+  "build": {
+    "env": {
+      "HUGO_VERSION": "0.173.2"
+    }
+  }
 }
