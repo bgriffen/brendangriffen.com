@@ -23,7 +23,7 @@ Today I'm Chief Technology Officer and co-founder of the second, [Dynomics Inc.]
 
 Alongside that, I build healthcare platforms as GM of AI & Engineering at [Magentus](https://www.magentus.com/).
 
-On the side, I help build deep tech companies big and small over at [grifflabs.dev](https://grifflabs.dev) - reach out if you'd like to collaborate.
+I also help build deep tech companies big and small over at [grifflabs.dev](https://grifflabs.dev) - reach out if you'd like to collaborate.
 
 I'm based between San Francisco and Brisbane, Australia.
 
