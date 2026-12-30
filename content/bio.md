@@ -11,21 +11,13 @@ ShowPostNavLinks: false
 ShowBreadCrumbs: false
 ---
 
-Hi, I'm Brendan. 
+Hi, I'm Brendan. I build platform tech at the intersection of biology, engineering and computer science.
 
-I build platform tech at the intersection of biology, engineering and computer science.
+In a past life I studied cosmology and galaxy formation at the Kavli Institute at MIT, leading the [Caterpillar Project](https://www.caterpillarproject.org/), and was a contributor to the [Illustris Project](https://www.illustris-project.org/) at the Center for Astrophysics at Harvard University. I then went to San Francisco and built two venture-backed platform biotech companies.
 
-In a past life I studied cosmology and galaxy formation at the Kavli Institute at MIT, leading the [Caterpillar Project](https://www.caterpillarproject.org/), and was a contributor to the [Illustris Project](https://www.illustris-project.org/) at the Center for Astrophysics at Harvard University.
+Today I'm Chief Technology Officer and co-founder of the second, [Dynomics Inc.](https://www.dynomics.com/), a startup focused on reversing heart failure, deploying complex *in silico* and *in vitro* systems. Alongside that, I build healthcare platforms as GM of AI & Engineering at [Magentus](https://www.magentus.com/).
 
-I then went to San Francisco and built two venture-backed platform biotech companies.
-
-Today I'm Chief Technology Officer and co-founder of the second, [Dynomics Inc.](https://www.dynomics.com/), a startup focused on reversing heart failure, deploying complex *in silico* and *in vitro* systems.
-
-Alongside that, I build healthcare platforms as GM of AI & Engineering at [Magentus](https://www.magentus.com/).
-
-I also help build deep tech companies big and small over at [grifflabs.dev](https://grifflabs.dev) - reach out if you'd like to collaborate.
-
-I'm based between San Francisco and Brisbane, Australia.
+I also help build deep tech companies big and small over at [grifflabs.dev](https://grifflabs.dev) - reach out if you'd like to collaborate. I'm based between San Francisco and Brisbane, Australia.
 
 ### Experience
 
