@@ -4,7 +4,7 @@
 
 Personal site.
 
-[**brendangriffen.com**](https://www.brendangriffen.com) · [about](https://www.brendangriffen.com/about/) · [code](https://www.brendangriffen.com/code/) · [blog](https://www.brendangriffen.com/posts/)
+[**brendangriffen.com**](https://www.brendangriffen.com) · [bio](https://www.brendangriffen.com/bio/) · [about](https://www.brendangriffen.com/about/) · [papers](https://www.brendangriffen.com/papers/) · [blog](https://www.brendangriffen.com/posts/)
 
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fwww.brendangriffen.com&up_message=online&up_color=brightgreen&down_message=down&down_color=red&label=brendangriffen.com&style=flat-square)](https://www.brendangriffen.com)
 [![Last Commit](https://img.shields.io/github/last-commit/bgriffen/brendangriffen.com?style=flat-square&label=last%20commit)](https://github.com/bgriffen/brendangriffen.com/commits/master)
@@ -55,13 +55,15 @@ git submodule update --init --recursive
 ├── config.yml                    # Hugo site config
 ├── vercel.json                   # Vercel build config
 ├── content/
-│   ├── about.md
-│   ├── code.md
+│   ├── about.md                  # Areas of work
+│   ├── bio.md                    # Biography, experience, education
+│   ├── papers.md                 # Papers, loaded from the bgriffen/cv repo
 │   ├── posts/                    # Blog posts
 │   └── assets/                   # Images referenced from content + project cards
 ├── layouts/
 │   ├── partials/
 │   │   ├── extend_head.html      # Analytics + math, production-gated
+│   │   ├── header.html           # Menu, GitHub, Twitter and theme toggle
 │   │   ├── home_info.html        # Homepage hero block
 │   │   └── math.html             # KaTeX loader
 │   └── shortcodes/
@@ -98,7 +100,7 @@ git submodule update --init --recursive && hugo --gc --minify
 
 ### Add a project card
 
-Project cards on `/code` are driven by `params.projectcards` in `config.yml`. Add an entry:
+Project cards (not used on any page at present) are driven by `params.projectcards` in `config.yml`. Add an entry:
 
 ```yaml
 - title: "name"
@@ -109,7 +111,7 @@ Project cards on `/code` are driven by `params.projectcards` in `config.yml`. Ad
   tags: ["python", "machine learning"]
 ```
 
-`content/code.md` filters cards by topic with the `projectcards` shortcode.
+The `projectcards` shortcode filters cards by topic.
 
 ### Add a blog post
 

@@ -31,11 +31,11 @@ languages:
       series: series
     menu:
       main:
+        - name: bio
+          url: bio/
+          weight: 1
         - name: about
           url: about/
-          weight: 1
-        - name: code
-          url: code/
           weight: 2
         # - name: blog
         #   url: posts/
@@ -50,7 +50,7 @@ languages:
         #  url: tags/
         #  weight: 10
         - name: papers
-          url: https://scholar.google.com.au/citations?user=ndwtPccAAAAJ
+          url: papers/
           weight: 4
         #- name: cv
         #  url: https://github.com/bgriffen/cv/
@@ -98,7 +98,7 @@ params:
       tags: ["geospatial", "python"]
     - title: "specufestor"
       image: "assets/specufestor.jpg"
-      description: "Specufestor is a Python package designed to streamline the acquisition and analysis of Australian property sale data. This tool collects and organizes historical property sales data, and utilises various property attributes including photos and geospatial datasets sourced through Wombat. Specufestor not only aggregates extensive property data but also employs predictive models to forecast property prices. It was primarily designed to find somewhere to live in the midst of a housing crisis but was subsequently expanded to be more useful."
+      description: "Specufestor is a Python package designed to streamline the acquisition and analysis of Australian property sale data. This tool collects and organises historical property sales data, and utilises various property attributes including photos and geospatial datasets sourced through Wombat. Specufestor not only aggregates extensive property data but also employs predictive models to forecast property prices. It was primarily designed to find somewhere to live in the midst of a housing crisis but was subsequently expanded to be more useful."
       url: "https://github.com/bgriffen/specufestor"
       topic: "geospatial"
       tags: ["geospatial","python","machine learning"]
@@ -110,7 +110,7 @@ params:
       tags: ["python", "numerical", "HPC"]
     - title: "cosmology made easy"
       image: "assets/cme.jpg"
-      description: "CME is a 'no-code' Python-based Graphical User Interface (GUI) engineered to manage and execute 'zoom-in' simulations of smaller cosmological regions from larger parent volumes. This constructs Lagrangian volumes and submits subsequent suites to HPC environments, enabling careful checks and optimizations of simulation parameters over an ensemble of runs. Key functionalities include the visualization of dark matter halo catalogues and Lagrangian volumes. CME collectively supports the design and execution of 'optimal' cosmological zoom-in simulations."
+      description: "CME is a 'no-code' Python-based Graphical User Interface (GUI) engineered to manage and execute 'zoom-in' simulations of smaller cosmological regions from larger parent volumes. This constructs Lagrangian volumes and submits subsequent suites to HPC environments, enabling careful checks and optimisations of simulation parameters over an ensemble of runs. Key functionalities include the visualisation of dark matter halo catalogues and Lagrangian volumes. CME collectively supports the design and execution of 'optimal' cosmological zoom-in simulations."
       url: "https://github.com/bgriffen/cme"
       topic: "astro"
       tags: ["python","qt", "HPC"]
@@ -128,13 +128,13 @@ params:
       tags: ["biotech", "controller", "GUI", "microfluidics"]
     - title: "protocoldb"
       image: "assets/protocoldb.jpg"
-      description: "protocolDB is a Python package designed to streamline the management of laboratory protocols and associated data in a structured database, easily accessible for querying and analysis. It automates database connections and setups, supporting both MySQL and PostgreSQL. Utilizing an ORM, the package defines a comprehensive schema encompassing projects, runs, experiments, samples, imaging, results, and various inventory items like components, cell lines, and media. The tool simplifies data entry and retrieval, enabling researchers to manage complex datasets involving multiple experimental steps, from seeding and medium changes to dissociation and detection instances."
+      description: "protocolDB is a Python package designed to streamline the management of laboratory protocols and associated data in a structured database, easily accessible for querying and analysis. It automates database connections and setups, supporting both MySQL and PostgreSQL. Utilising an ORM, the package defines a comprehensive schema encompassing projects, runs, experiments, samples, imaging, results, and various inventory items like components, cell lines, and media. The tool simplifies data entry and retrieval, enabling researchers to manage complex datasets involving multiple experimental steps, from seeding and medium changes to dissociation and detection instances."
       url: "https://github.com/scaledbiolabs/protocoldb"
       topic: "biotech"
       tags: ["assays", "python", "SQL"]
     - title: "ezpubmed"
       image: "assets/ezpubmed.jpg"
-      description: "ezpubmed is a Python package designed to maintain an up-to-date local datastore of the world's biomedical literature (pubmed), easily convertible into a pandas DataFrame for analysis. It automates the synchronization of PubMed's 'baseline' and 'updatefiles' datasets, which include all historical papers and current year entries. Utilizing the peewee ORM, it efficiently manages updates and metadata corrections in a SQLite database. The tool simplifies the setup process and supports advanced functionalities such as custom queries and basic NLP tasks (e.g. LLMs), making it an effective solution for researchers needing streamlined access to comprehensive PubMed data."
+      description: "ezpubmed is a Python package designed to maintain an up-to-date local datastore of the world's biomedical literature (pubmed), easily convertible into a pandas DataFrame for analysis. It automates the synchronisation of PubMed's 'baseline' and 'updatefiles' datasets, which include all historical papers and current year entries. Utilising the peewee ORM, it efficiently manages updates and metadata corrections in a SQLite database. The tool simplifies the setup process and supports advanced functionalities such as custom queries and basic NLP tasks (e.g. LLMs), making it an effective solution for researchers needing streamlined access to comprehensive PubMed data."
       url: "https://github.com/bgriffen/ezpubmed"
       topic: "biotech"
       tags: ["python", "natural language processing"]
@@ -169,8 +169,6 @@ params:
       url: "https://www.twitter.com/brendangriffen/"
     - name: linkedin
       url: "https://www.linkedin.com/in/brendangriffen/"
-    - name: RsS
-      url: "index.xml"
 
   editPost:
     URL: "https://github.com/bgriffen/brendangriffen.com/tree/master/content"

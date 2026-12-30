@@ -4,7 +4,9 @@
         {{- if site.Copyright }}
         <span>{{ site.Copyright | markdownify }}</span>
         {{- else }}
-        <span>&copy; {{ now.Year }} <a href="{{ "" | absLangURL }}">{{ site.Title }}</a></span>
+        <span>&copy; <span id="footer-year">{{ now.Year }}</span> <a href="{{ "" | absLangURL }}">{{ site.Title }}</a></span>
+        {{- /* now.Year is fixed at build time, so use the visitor's year to roll over without a deploy */}}
+        <script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>
         {{- end }}
     {{- end }}
 

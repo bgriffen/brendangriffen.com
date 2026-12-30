@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('#menu a, nav a').forEach(function (link) {
         link.addEventListener('click', function () {
             posthog.capture('nav_item_clicked', {
-                label: link.textContent.trim(),
+                label: link.textContent.trim() || link.title,
                 url: link.href,
             });
         });
