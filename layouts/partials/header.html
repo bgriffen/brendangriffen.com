@@ -1,11 +1,14 @@
-{{- /* Replaces the theme's header: GitHub, Twitter and the theme toggle sit at the top right */ -}}
+{{- /* Replaces the theme's header: GitHub, Twitter and the theme toggle sit at the top right. The landing page shows only the toggle */ -}}
 <header class="header">
     <nav class="header-nav">
         {{- $label := site.Params.label.text | default site.Title }}
+        {{- if not .IsHome }}
         <div class="logo">
             <a href="{{ "" | absLangURL }}" accesskey="h" title="{{ $label }} (Alt + H)">{{ $label }}</a>
         </div>
+        {{- end }}
         <div class="header-right">
+        {{- if not .IsHome }}
         {{- $page_url := .Permalink | absLangURL }}
         <ul id="menu" class="menu">
             {{- range site.Menus.main }}
@@ -17,13 +20,16 @@
             </li>
             {{- end }}
         </ul>
+        {{- end }}
         <div class="header-actions">
+            {{- if not .IsHome }}
             {{- range site.Params.socialIcons }}
             {{- if in (slice "github" "twitter") .name }}
             {{- $title := cond (eq .name "github") "GitHub" "Twitter" }}
             <a href="{{ .url | safeURL }}" target="_blank" rel="noopener noreferrer me" title="{{ $title }}" aria-label="{{ $title }}">
                 {{ partial "svg.html" . }}
             </a>
+            {{- end }}
             {{- end }}
             {{- end }}
             <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">

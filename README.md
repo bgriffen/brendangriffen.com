@@ -4,7 +4,7 @@
 
 Personal site.
 
-[**brendangriffen.com**](https://www.brendangriffen.com) · [bio](https://www.brendangriffen.com/bio/) · [about](https://www.brendangriffen.com/about/) · [papers](https://www.brendangriffen.com/papers/) · [blog](https://www.brendangriffen.com/posts/)
+[**brendangriffen.com**](https://www.brendangriffen.com) · [about](https://www.brendangriffen.com/about/) · [work](https://www.brendangriffen.com/work/) · [papers](https://www.brendangriffen.com/papers/) · [blog](https://www.brendangriffen.com/posts/)
 
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fwww.brendangriffen.com&up_message=online&up_color=brightgreen&down_message=down&down_color=red&label=brendangriffen.com&style=flat-square)](https://www.brendangriffen.com)
 [![Last Commit](https://img.shields.io/github/last-commit/bgriffen/brendangriffen.com?style=flat-square&label=last%20commit)](https://github.com/bgriffen/brendangriffen.com/commits/master)
@@ -54,10 +54,13 @@ git submodule update --init --recursive
 .
 ├── config.yml                    # Hugo site config
 ├── vercel.json                   # Vercel build config
+├── assets/
+│   ├── css/extended/             # Styles added to the theme
+│   └── images/profile.jpg        # Landing page photo
 ├── content/
-│   ├── about.md                  # Areas of work
-│   ├── bio.md                    # Biography, experience, education
-│   ├── papers.md                 # Papers, loaded from the bgriffen/cv repo
+│   ├── about.md                  # Background, experience, education
+│   ├── papers.md                 # Papers and citation stats, loaded from the bgriffen/cv repo
+│   ├── work.md                   # Areas of work
 │   ├── posts/                    # Blog posts
 │   └── assets/                   # Images referenced from content + project cards
 ├── layouts/
@@ -67,6 +70,7 @@ git submodule update --init --recursive
 │   │   ├── home_info.html        # Homepage hero block
 │   │   └── math.html             # KaTeX loader
 │   └── shortcodes/
+│       ├── citations.html        # Citation stats and chart (data updated weekly by the cv repo)
 │       └── projectcards.html     # Renders config.yml params.projectcards
 ├── static/
 │   ├── js/posthog.js             # PostHog loader (kept out of Hugo's JS minifier)

@@ -1,0 +1,54 @@
+{{- /* Citation stats and chart. The numbers are saved weekly in the bgriffen/cv repo by scripts/update-citations */ -}}
+<section id="citations" class="citations" data-src="{{ site.Params.citationsUrl }}" hidden>
+    <dl class="cite-stats">
+        <div><dt>citations</dt><dd id="cite-total"></dd></div>
+        <div><dt>h-index</dt><dd id="cite-h"></dd></div>
+    </dl>
+    <p class="cite-title">Citations per year</p>
+    <div class="cite-chart" id="cite-chart" role="img"></div>
+    <p class="cite-note" id="cite-note"></p>
+</section>
+<script>
+  (() => {
+    const box = document.getElementById("citations");
+    const el = (tag, cls, text) => {
+      const node = document.createElement(tag);
+      if (cls) node.className = cls;
+      if (text !== undefined) node.textContent = text;
+      return node;
+    };
+    fetch(box.dataset.src)
+      .then(response => {
+        if (!response.ok) throw new Error(response.status);
+        return response.json();
+      })
+      .then(data => {
+        const fmt = n => n.toLocaleString("en-AU");
+        document.getElementById("cite-total").textContent = fmt(data.citations);
+        document.getElementById("cite-h").textContent = data.h_index;
+
+        const chart = document.getElementById("cite-chart");
+        const years = data.by_year;
+        const max = Math.max(...years.map(d => d.citations));
+        const partYear = Number(data.updated.slice(0, 4));
+        years.forEach((d, i) => {
+          const soFar = d.year === partYear ? " so far" : "";
+          const col = el("div", "cite-col");
+          const plot = el("div", "cite-plot");
+          const bar = el("div", soFar ? "cite-bar cite-part" : "cite-bar");
+          bar.style.height = (100 * d.citations / max) + "%";
+          if (d.citations === max) bar.append(el("span", "cite-value", fmt(d.citations)));
+          plot.append(bar);
+          const tip = "cite-tip" + (i < 2 ? " cite-tip-start" : i > years.length - 3 ? " cite-tip-end" : "");
+          col.append(el("span", tip, d.year + soFar + ": " + fmt(d.citations)), plot);
+          col.append(el("span", "cite-year", (years.length - 1 - i) % 2 ? "" : "\u2019" + String(d.year).slice(2)));
+          chart.append(col);
+        });
+        chart.setAttribute("aria-label", "Bar chart of citations per year. " + years.map(d => d.year + ": " + d.citations).join(", ") + ".");
+        const date = new Date(data.updated + "T00:00:00").toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" });
+        document.getElementById("cite-note").textContent = "Covers all my papers, including those not listed below. Source: " + data.source + ", " + date + ".";
+        box.hidden = false;
+      })
+      .catch(() => { box.hidden = true; });
+  })();
+</script>

@@ -31,11 +31,11 @@ languages:
       series: series
     menu:
       main:
-        - name: bio
-          url: bio/
-          weight: 1
         - name: about
           url: about/
+          weight: 1
+        - name: work
+          url: work/
           weight: 2
         # - name: blog
         #   url: posts/
@@ -153,6 +153,9 @@ params:
         url: archives
       - name: Tags
         url: tags
+
+  # Citation numbers for the papers page, updated weekly in the cv repo
+  citationsUrl: "https://raw.githubusercontent.com/bgriffen/cv/main/data/citations.json"
 
   homeInfoParams:
     Title: "Hi, I'm"

@@ -1,11 +1,20 @@
 {{- with site.Params.homeInfoParams }}
 <article class="first-entry home-info">
+    {{- with resources.Get "images/profile.jpg" }}
+    {{- $img := .Resize "480x webp q85" }}
+    <img class="profile-photo" src="{{ $img.RelPermalink }}" width="480" height="480" alt="Brendan crossing a glacier with an ice axe, the sun low behind the mountains">
+    {{- end }}
     <header class="entry-header">
-        <h1>{{ .Title | markdownify }} <span style="color:#3cc0f2"><u><a href="{{ "bio/" | relURL }}">{{ .Name | markdownify }}</a></u></span>.</h1>
+        <h1>{{ .Title | markdownify }} <span style="color:#3cc0f2"><u><a href="{{ "about/" | relURL }}">{{ .Name | markdownify }}</a></u></span>.</h1>
     </header>
     <div class="entry-content">
         {{ .Content | markdownify }}
     </div>
+    <nav class="home-links" aria-label="Pages">
+        {{- range site.Menus.main }}
+        <a href="{{ .URL | absLangURL }}">{{ .Name }}</a>
+        {{- end }}
+    </nav>
     <footer class="entry-footer">
         {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
     </footer>

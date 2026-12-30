@@ -11,7 +11,9 @@ ShowPostNavLinks: false
 ShowBreadCrumbs: false
 ---
 
-A selection of my published papers.
+{{< citations >}}
+
+A selection of my published papers. The full list is on [Google Scholar](https://scholar.google.com/citations?user=ndwtPccAAAAJ).
 
 ### Biotechnology
 

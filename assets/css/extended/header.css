@@ -6,10 +6,12 @@
 
 .header-right {
     column-gap: var(--gap);
+    margin-inline-start: auto;
 }
 
 .header-actions {
     column-gap: 0.9rem;
+    min-height: var(--header-height);
 }
 
 .header-actions a,
@@ -31,5 +33,19 @@
 
     .header-right .menu {
         column-gap: 0.8rem;
+    }
+}
+
+@media (max-width: 350px) {
+    .header-right {
+        column-gap: 0.7rem;
+    }
+
+    .header-right .menu {
+        column-gap: 0.6rem;
+    }
+
+    .header-actions {
+        column-gap: 0.6rem;
     }
 }

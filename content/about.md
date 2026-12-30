@@ -2,8 +2,8 @@
 title: "about."
 layout: "page"
 url: "/about"
-aliases: ["/code"]
-summary: "Current and previous themes of Brendan Griffen's work: healthcare, drug discovery, biotech, geospatial, astrophysics and education."
+aliases: ["/bio"]
+summary: "About Brendan Griffen: background, experience and education."
 disableShare: true
 showtoc: false
 hidemeta: true
@@ -12,18 +12,32 @@ ShowPostNavLinks: false
 ShowBreadCrumbs: false
 ---
 
-These are the current and previous themes of my work:
+Hi, I'm Brendan. I help companies of all sizes realise their ambitions, in fields as diverse as industrial biotech, synthetic biology, healthcare, GIS and engineering.
 
-**Healthcare** - building the software that runs specialist medical practices, from patient intake to AI scribes and billing. Used by tens of thousands of specialist doctors every day, e.g. [Magentus](https://www.magentus.com/practice-management/?r=g).
+In a past life I studied cosmology and galaxy formation at the Kavli Institute at MIT, leading the [Caterpillar Project](https://www.caterpillarproject.org/), and was a contributor to the [Illustris Project](https://www.illustris-project.org/) at the Center for Astrophysics at Harvard University. I then went to San Francisco and built two venture-backed platform biotech companies.
 
-**Drug Discovery** - building cardiac drug discovery platforms spanning functional assay, proteomic, genomic and biobank data. Used by multiple labs in Australia, e.g. [Dynomics](https://www.dynomics.com/).
+Today I'm Chief Technology Officer and co-founder of the second, [Dynomics Inc.](https://www.dynomics.com/), a startup focused on reversing heart failure, deploying complex *in silico* and *in vitro* systems. Alongside that, I build healthcare platforms as GM of AI & Engineering at [Magentus](https://www.magentus.com/).
 
-**Biotech** - building microfluidic chips that find the best conditions for growing cells. A combinatorial system that tests thousands of conditions at once to accelerate drug discovery, e.g. [Scaled Biolabs](https://aibn.uq.edu.au/node/3174).
+I want to help build a future that's more exciting than just solving problems. If you'd like to collaborate, reach out at [grifflabs.dev](https://grifflabs.dev). I'm based between San Francisco and Brisbane, Australia.
 
-**Geospatial** - turning public records into maps and data that anyone can search. Covers planning, property, demographics and flooding, e.g. [Brisbane development explorer](https://brisbane.grifflabs.dev/).
+### Experience
 
-**Astrophysics** - simulating how the Milky Way and its satellite galaxies formed. Used non-linear structure formation to understand galaxy formation, e.g. the [Caterpillar Project](https://caterpillarproject.org/).
+* <span style="float:right; margin-left:1em;">2026 - <i>present</i></span>GM AI & Engineering @ [Magentus](https://www.magentus.com/)
+* <span style="float:right; margin-left:1em;">2025 - 2026</span>Head of AI @ [Magentus](https://www.magentus.com/)
+* <span style="float:right; margin-left:1em;">2021 - <i>present</i></span>CTO & co-founder @ [Dynomics Inc.](https://dynomics.com)
+* <span style="float:right; margin-left:1em;">2017 - 2020</span>CTO & co-founder @ Scaled Biolabs Inc.
+* <span style="float:right; margin-left:1em;">2013 - 2017</span>Postdoctoral Scholar, Massachusetts Institute of Technology
 
-**Education** - building school curriculums for the 21st century. Helps educators find links between academic disciplines, e.g. the [Center for Curriculum Redesign](https://curriculumredesign.org/).
+San Francisco accelerators:
 
-**Homelab** - running my own services on Unraid and TrueNAS, and training and deploying local LLMs and machine learning models.
+* [Boost VC (Tribe 13)](https://www.boost.vc/) &mdash; backing sci-fi founders.
+* [Indie Bio (Batch 4)](https://indiebio.co/) &mdash; the world's largest biotech investor.
+
+### Education
+
+* <span style="float:right; margin-left:1em;">2008 - 2012</span>Ph.D. (computational astrophysics), University of Queensland
+* <span style="float:right; margin-left:1em;">2003 - 2007</span>Bachelor of Science (+Hons.), University of Queensland
+
+### Homelab
+
+At home I run my own services on Unraid and TrueNAS, and train and deploy local LLMs and machine learning models.

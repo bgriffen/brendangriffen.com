@@ -1,0 +1,140 @@
+.citations {
+    --cite-bar: #1b8fc4;
+    margin: 1.5rem 0 2rem;
+}
+
+[data-theme="dark"] .citations {
+    --cite-bar: #3cc0f2;
+}
+
+.post-content .cite-stats {
+    display: flex;
+    gap: 2.5rem;
+    margin: 0 0 1.5rem;
+}
+
+.cite-stats div {
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.post-content .cite-stats dd {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.citations .cite-stats dt,
+.citations .cite-stats dd,
+.citations .cite-value,
+.citations .cite-year {
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+.cite-stats dt,
+.post-content .cite-title,
+.post-content .cite-note {
+    color: var(--secondary);
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.post-content .cite-title {
+    margin: 0;
+}
+
+.cite-chart {
+    display: flex;
+}
+
+.cite-col {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+.cite-plot {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 160px;
+    padding-top: 24px;
+    box-sizing: border-box;
+    border-bottom: 1px solid var(--tertiary);
+}
+
+.cite-bar {
+    position: relative;
+    width: 70%;
+    max-width: 24px;
+    border-radius: 4px 4px 0 0;
+    background: var(--cite-bar);
+}
+
+.cite-part {
+    background: color-mix(in srgb, var(--cite-bar) 55%, var(--theme));
+}
+
+.cite-col:hover .cite-bar {
+    filter: brightness(0.85);
+}
+
+.cite-value {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--primary);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.cite-year {
+    display: flex;
+    justify-content: center;
+    height: 1.6em;
+    color: var(--secondary);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.cite-tip {
+    display: none;
+    position: absolute;
+    z-index: 1;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 2px 8px;
+    border-radius: 4px;
+    background: var(--primary);
+    color: var(--theme);
+    font-size: 13px;
+    line-height: 1.6;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.cite-tip-start {
+    left: 0;
+    transform: none;
+}
+
+.cite-tip-end {
+    right: 0;
+    left: auto;
+    transform: none;
+}
+
+.cite-col:hover .cite-tip {
+    display: block;
+}
+
+.post-content .cite-note {
+    margin: 0.3rem 0 0;
+    font-size: 13px;
+}
