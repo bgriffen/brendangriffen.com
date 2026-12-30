@@ -1,5 +1,6 @@
 {{- /* Citation stats and chart. The numbers are saved weekly in the bgriffen/cv repo by scripts/update-citations */ -}}
 <section id="citations" class="citations" data-src="{{ site.Params.citationsUrl }}" hidden>
+    <h3>Citations</h3>
     <dl class="cite-stats">
         <div><dt>citations</dt><dd id="cite-total"></dd></div>
         <div><dt>h-index</dt><dd id="cite-h"></dd></div>
@@ -46,7 +47,7 @@
         });
         chart.setAttribute("aria-label", "Bar chart of citations per year. " + years.map(d => d.year + ": " + d.citations).join(", ") + ".");
         const date = new Date(data.updated + "T00:00:00").toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" });
-        document.getElementById("cite-note").textContent = "Covers all my papers, including those not listed below. Source: " + data.source + ", " + date + ".";
+        document.getElementById("cite-note").textContent = "Covers all my papers, including those not listed above. Source: " + data.source + ", " + date + ".";
         box.hidden = false;
       })
       .catch(() => { box.hidden = true; });

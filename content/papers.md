@@ -11,8 +11,6 @@ ShowPostNavLinks: false
 ShowBreadCrumbs: false
 ---
 
-{{< citations >}}
-
 A selection of my published papers. The full list is on [Google Scholar](https://scholar.google.com/citations?user=ndwtPccAAAAJ).
 
 ### Biotechnology
@@ -47,6 +45,8 @@ Unable to load publication list.
 </script>
 
 <ul id="publist-astro"></ul>
+
+{{< citations >}}
 
 <script src="/js/mustache-4.2.0.min.js"></script>
 <script>
