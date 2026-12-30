@@ -47,7 +47,7 @@
         });
         chart.setAttribute("aria-label", "Bar chart of citations per year. " + years.map(d => d.year + ": " + d.citations).join(", ") + ".");
         const date = new Date(data.updated + "T00:00:00").toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" });
-        document.getElementById("cite-note").textContent = "Covers all my papers, including those not listed above. Source: " + data.source + ", " + date + ".";
+        document.getElementById("cite-note").textContent = "Covers all papers, including those not listed above. Source: " + data.source + ", " + date + ".";
         box.hidden = false;
       })
       .catch(() => { box.hidden = true; });

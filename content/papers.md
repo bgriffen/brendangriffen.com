@@ -19,7 +19,7 @@ A selection of my published papers. The full list is on [Google Scholar](https:/
 {{#pubsother}}
 <li>
     {{authorsFormat}}, {{year}}, <a href="{{url}}"><i>{{title}}</i></a>, {{pub}}.
-    {{#codeLink}}<br><small>[<a href="{{codeLink}}">code</a>]</small>{{/codeLink}}
+    {{#link}}<br><small>[<a href="{{url}}">{{label}}</a>]</small>{{/link}}
 </li>
 {{/pubsother}}
 {{^pubsother}}
@@ -36,7 +36,7 @@ Unable to load publication list.
 {{#pubs}}
 <li>
     {{authorsFormat}}, {{year}}, <a href="{{url}}"><i>{{title}}</i></a>, {{pub}}.
-    {{#codeLink}}<br><small>[<a href="{{codeLink}}">code</a>]</small>{{/codeLink}}
+    {{#link}}<br><small>[<a href="{{url}}">{{label}}</a>]</small>{{/link}}
 </li>
 {{/pubs}}
 {{^pubs}}
@@ -50,7 +50,9 @@ Unable to load publication list.
 
 <script src="/js/mustache-4.2.0.min.js"></script>
 <script>
-  var codeMap = {
+  // Extra links shown under a paper, matched by DOI
+  var linkMap = {
+    "10.1016/j.stem.2026.07.004": { label: "interactive atlas", url: "https://atlas.dynomics.com/" }
   };
 
   function formatAuthors(authors) {
@@ -87,7 +89,7 @@ Unable to load publication list.
         // Format authors
         data = data.map(value => {
           value.authorsFormat = formatAuthors(value.authors);
-          value.codeLink = codeMap[value.doi];
+          value.link = linkMap[value.doi];
           return value;
         });
 
@@ -114,7 +116,7 @@ Unable to load publication list.
         // Format authors
         data = data.map(value => {
           value.authorsFormat = formatAuthors(value.authors);
-          value.codeLink = codeMap[value.doi];
+          value.link = linkMap[value.doi];
           return value;
         });
 
