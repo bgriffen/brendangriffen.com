@@ -12,7 +12,7 @@ Previously, he studied cosmology and galaxy formation at the Kavli Institute at 
 
 ## Site Structure
 
-- /about - Background, experience, education and homelab
+- /about - Background, experience and education
 - /work - Areas of work, with an example of each: healthcare, drug discovery, biotech, geospatial, astrophysics and education
 - /papers - Selected papers in biotechnology and astrophysics
 

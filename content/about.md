@@ -37,7 +37,3 @@ San Francisco accelerators:
 
 * <span style="float:right; margin-left:1em;">2008 - 2012</span>Ph.D. (computational astrophysics), University of Queensland
 * <span style="float:right; margin-left:1em;">2003 - 2007</span>Bachelor of Science (+Hons.), University of Queensland
-
-### Homelab
-
-At home I run my own services on Unraid and TrueNAS, and train and deploy local LLMs and machine learning models.
