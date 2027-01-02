@@ -12,6 +12,10 @@
     border-radius: 12px;
 }
 
+.home-info .entry-header {
+    margin-bottom: 0.75rem;
+}
+
 .home-info .social-icons {
     display: flex;
     justify-content: center;
@@ -25,7 +29,7 @@
     display: flex;
     justify-content: center;
     column-gap: 1.5rem;
-    margin: 0.4rem 0 0.8rem;
+    margin: 1.25rem 0 1rem;
 }
 
 .home-links a {
